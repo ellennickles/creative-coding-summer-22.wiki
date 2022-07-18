@@ -8,7 +8,7 @@
   - [The Coding Train's Introduction to p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   - [xin xin's Intro to Programming in p5.js](https://www.youtube.com/playlist?list=PLT233rQkMw761t_nQ_6GkejNT1g3Ew4PU)
   - Qtv (Creative Coding Tutorials in Chinese): [on bilibili](https://space.bilibili.com/442343394) / [on YouTube](https://www.youtube.com/channel/UCzMs9qg50AW2LEpLDzHT5NA/videos)
-  - [Nature of Code (by Dan Shiffman)] (https://www.youtube.com/watch?v=70MQ-FugwbI&list=PLRqwX-V7Uu6ZV4yEcW3uDwOgGXKUUsPOM)
+  - [Nature of Code by Dan Shiffman](https://www.youtube.com/watch?v=70MQ-FugwbI&list=PLRqwX-V7Uu6ZV4yEcW3uDwOgGXKUUsPOM)
 
 - Written tutorials 
   - Allison Parrish’s [Creative Coding Notes](https://creative-coding.decontextualize.com/)
