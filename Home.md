@@ -30,7 +30,7 @@
 - [test pattern](https://www.ryojiikeda.com/project/testpattern/) / Ryoji Ikeda, 2008 - 2019
 - [The Sweet Screen](https://studiomoniker.com/projects/the-sweet-screen) / Studio Moniker, 2020
 - [Delicate Boundaries](http://csugrue.com/delicateboundaries/) / Christine Sugrue 2006
-- [Keyflies](https://vimeo.com/151334392) / Miles Hiroo Peyton 2013
+- [Keyfleas](https://vimeo.com/151334392) / Miles Hiroo Peyton 2013
 - [Cyber Garden](https://www.facebook.com/sebastian.m.art/posts/2241495035986737) / Sebastian Masuda 2021
 - [Cipriani 25 Broadway](https://momentfactory.com/work/all/all/cipriani-25-broadway) / Moment Factory, 2018-2019
 - [NTFs](https://eventstructure.com/NTFs_aaajiao) / aaajiao, 2020-2021
