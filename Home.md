@@ -93,7 +93,7 @@
 - [Sound Affects](https://vimeo.com/33884207) / Jack Kalish 2021
 - [Sigid Play](https://itp.nyu.edu/lowres/thesisarchive2021/?christina-lan) / Christina Lan 2021
 - [Jazz.computer](http://jazz.computer/) / Yotam Mann and Sarah Rothberg 
-- [Symphonies of the Planets](https://www.parkjoohyun.com/symphonies-of-the-planets) / Joohyun Park 2020
+- [Symphonies of the Planets](https://symphonies-of-the-planets.parkjoohyun.com/) / Joohyun Park 2020
 - [Sidewalk Orchestra](https://www.youtube.com/watch?v=Sz0IXDZDiWc) / Christobal Valenzuela 2018
 - [Patatap](https://patatap.com/) & [Typatone](https://www.typatone.com/) / Jono Brandel and Lullatone 2021
 - [Plink](http://dinahmoelabs.com/_plink/) / DinahMoe
